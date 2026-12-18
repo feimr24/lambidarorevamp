@@ -1,0 +1,256 @@
+[
+  {
+    "category_name": "Pendaftaran Penduduk",
+    "description": "Bidang layanan Dinas Kependudukan dan Pencatatan Sipil Kota Palembang.",
+    "sub_category": [
+      {
+        "sub_category_name": "KTP-EL",
+        "description": "Terdapat 3 jenis layanan KTP-EL yaitu KTP-EL Perubahan data, KTP-EL Rusak dan KTP-EL Hilang. Layanan KTP-EL ini adalah system booking pencetakan, dimana setelah melakukan pendaftaran pemohon akan mendapatkan Jadwal kunjungan (tempat dan waktu pencetakan).",
+        "regulation": [],
+        "status": true,
+        "status_description": "Operator lagi badmood",
+        "optional_sub_category": [
+          {
+            "sub_category_name": "KTP-EL Perubahan Elemen Data",
+            "description": "Layanan pencetakan KTP-EL dikarenakan adanya perubahan elemen data pada KTP-EL. Pastikan sebelum mengajukan cetak KTP-EL Perubahan data tersebut sudah tercatat dalam kartu keluarga.",
+            "regulation": [
+              "Pemohon merupakan penduduk kota palembang",
+              "Mengunggah KTP-EL asli pemohon",
+              "Mengunggah kartu keluarga asli terbaru (yang sudah diperbaiki data untuk perubahannya)",
+              "Pada saat pencetakan menunjukkan bukti pendaftaran dari aplikasi LAMBIDARO kepada petugas pencetak KTP-EL",
+              "Membawa KTP-EL asli yang lama",
+              "KTP-EL harus diambil langsung oleh pemohon atau anggota keluarga dalam satu Kartu Keluarga",
+              "Menyerahkan KTP Lama untuk ditukarkan dengan KTP Baru saat pengambilan KTP Baru",
+              "Pengambilan KTP harus dilakukan oleh yang bersangkutan",
+              "Jika yang bersangkutan terkendala dan terpaksa diwakilkan oleh orang lain maka harus disertakan surat kuasa beserta data dukung lainnya seperti Kartu Keluarga (KK)"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "KTP-EL Rusak",
+            "description": "Layanan pencetakan KTP-EL dikarenakan adanya kerusakan pada kartu KTP-El nya baik berupa kerusakan fisik ataupun tidak terbacanya chip KTP-EL.",
+            "regulation": [
+              "Pemohon merupakan penduduk kota palembang",
+              "Mengunggah KTP-EL asli pemohon",
+              "Mengunggah Kartu Keluarga asli",
+              "Pada saat pencetakan menunjukkan bukti pendaftaran dari aplikasi LAMBIDARO kepada petugas pencetak KTP-EL",
+              "Membawa KTP-EL asli yang rusak",
+              "KTP-EL harus diambil langsung oleh pemohon atau anggota keluarga dalam satu Kartu Keluarga",
+              "Menyerahkan KTP Lama untuk ditukarkan dengan KTP Baru saat pengambilan KTP Baru",
+              "Pengambilan KTP harus dilakukan oleh yang bersangkutan",
+              "Jika yang bersangkutan terkendala dan terpaksa diwakilkan oleh orang lain maka harus disertakan surat kuasa beserta data dukung lainnya seperti Kartu Keluarga (KK)"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "KTP-EL Hilang",
+            "description": "KTP-EL hilang merupakan layanan pencetakan KTP-EL dikarenakan kehilangan kartu KTP-El.",
+            "regulation": [
+              "Pemohon merupakan penduduk kota palembang",
+              "Mengunggah surat keterangan kehilangan dari kepolisian asli dan membawa saat pengambilan",
+              "Mengunggah Kartu Keluarga asli",
+              "Pada saat pencetakan menunjukkan bukti pendaftaran dari aplikasi LAMBIDARO kepada petugas pencetak KTP-EL",
+              "KTP-EL harus diambil langsung oleh pemohon atau anggota keluarga dalam satu Kartu Keluarga",
+              "Meyerahkan surat keterangan hilang dari Kepolisian ke Petugas saat pengambilan KTP",
+              "Pengambilan KTP harus dilakukan oleh yang bersangkutan",
+              "Jika yang bersangkutan terkendala dan terpaksa diwakilkan oleh orang lain maka harus disertakan surat kuasa beserta data dukung lainnya seperti Kartu Keluarga (KK)"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          }
+        ]
+      },
+      {
+        "sub_category_name": "Kartu Identitas Anak (KIA)",
+        "description": "Terdapat 2 jenis layanan KIA yaitu KIA Anak Usia 0 s.d 5 tahun dan KIA Anak Usia 5 s.d 17 tahun. Output dari pelayanan KIA berupa fisik Kartu Identitas Anak (KIA).",
+        "regulation": [],
+        "status": true,
+        "status_description": null,
+        "optional_sub_category": [
+          {
+            "sub_category_name": "KIA anak usia 0 sampai dengan 5 tahun",
+            "description": "Layanan Pembuatan Kartu Identitas Anak (KIA) berusia dari 0 sampai dengan 5 tahun.",
+            "regulation": [
+              "Pemohon merupakan penduduk kota palembang",
+              "Anak sudah memiliki akta kelahiran",
+              "Mengunggah kartu keluarga asli",
+              "Disaat pengambilan KIA pemohon harus menunjukkan bukti pendaftaran dari aplikasi LAMBIDARO dan Kartu Keluarga"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "KIA anak usia 5 sampai dengan 17 tahun",
+            "description": "Layanan Pembuatan Kartu Identitas Anak (KIA) berusia dari 5 sampai dengan 17 tahun.",
+            "regulation": [
+              "Pemohon merupakan penduduk kota palembang",
+              "Anak sudah memiliki akta kelahiran",
+              "Mengunggah kartu keluarga asli",
+              "Mengunggah pas foto berwarna",
+              "Disaat pengambilan KIA pemohon harus menunjukkan bukti pendaftaran dari aplikasi LAMBIDARO dan Kartu Keluarga"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          }
+        ]
+      },
+      {
+        "sub_category_name": "Kartu Keluarga",
+        "description": "Terdapat 3 jenis layanan yaitu Perubahan Data Kartu Keluarga, Kartu Keluarga Hilang, dan Kartu Keluarga Barcode/ Kartu Keluarga Rusak tanpa Perubahan Data.",
+        "regulation": [],
+        "status": true,
+        "status_description": null,
+        "optional_sub_category": [
+          {
+            "sub_category_name": "Kartu Keluarga Perubahan Data",
+            "description": "Pengajuan Kartu Keluarga Perubahan Data, diperuntukan untuk penduduk yang ingin memperbaiki atau merubah data kependudukannya.",
+            "regulation": [
+              "Mengunggah Kartu Keluarga Asli",
+              "Dokumen Pendukung asli. Pembetulan Nama : Akta Kelahiran dan Ijazah. Pembetulan Tempat Lahir : Akta Kelahiran dan Ijazah. Pembetulan Tanggal Lahir : Akta Kelahiran dan Ijazah. Perubahan Pendidikan : Ijazah Terakhir. Perubahan Pekerjaan : Surat Keterangan Kerja dari Tempat Bekerja.",
+              "Untuk Layanan Perubahan Nama atau Tempat  dan Tanggal Lahir untuk mendatangi Kantor Disdukcapil Palembang",
+              "Untuk Perubahan Alamat pada Kartu Keluarga Silahkan Gunakan Menu Pindah Datang-Pindah Dalam Kota."
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "Kartu Keluarga Hilang",
+            "description": "Pengajuan Kartu Keluarga Hilang, merupakan pengajuan dikarenakan kartu keluarga yang dimiliki oleh pemohon hilang.",
+            "regulation": ["Surat Keterangan Kehilangan dari Kepolisian"],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "Kartu Keluarga Barcode/ Kartu Keluarga Rusak tanpa Perubahan Data",
+            "description": "Merupakan pengajuan penggantian kartu keluarga yang ditandatangani manual atau kartu keluarga rusak menjadi kartu keluarga barcode tanpa perubahan data.",
+            "regulation": [
+              "Mengunggah Kartu Keluarga lama/ rusak asli",
+              "Mengunggah KTP-EL asli kepala keluarga"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "Penambahan Anggota Keluarga (Anak)",
+            "description": "Sambut kehadiran buah hati dengan mendaftarkannya ke KK melalui fitur ini. Cukup unggah dokumen yang diperlukan, dan pantau proses pembaruan KK Anda langsung dari aplikasi.",
+            "regulation": [
+              "Pemohon merupakan penduduk kota palembang",
+              "Data anak belum tercatat di Kartu Keluarga",
+              "Mengunggah KTP-EL asli suami istri",
+              "Mengunggah buku nikah/akta perkawinan asli",
+              "Mengunggah surat keterangan kelahiran asli dari RS/klinik/bidan bersalin"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          }
+        ]
+      },
+      {
+        "sub_category_name": "Pindah-Datang",
+        "description": "Terdapat 3 jenis layanan Pindah-Datang yaitu Pindah Dalam Kota, Pindah Antar Kabupaten/Kota/Provinsi, dan Kedatangan.",
+        "regulation": [],
+        "status": true,
+        "status_description": null,
+        "optional_sub_category": [
+          {
+            "sub_category_name": "Pindah Dalam Kota",
+            "description": "Layanan yang diperuntukan untuk pembuatan Surat Keterangan Pindah Warga Negara Indonesia (SKPWNI) untuk pindah antar kelurahan/kecamatan.",
+            "regulation": [
+              "Kartu Keluarga asli",
+              "KTP-EL asli (apabila yang melakukan pindah diatas usia 17 tahun)",
+              "Kartu Keluarga tumpang/ tujuan asli (apabila yang melakukan pindah anak dibawah usia 17 tahun)"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "Pindah Antar Kabupaten/Kota/Provinsi",
+            "description": "Layanan yang diperuntukan untuk pembuatan Surat Keterangan Pindah Warga Negara Indonesia (SKPWNI) warga dari kota Palembang ke kabupaten/kota/provinsi lain.",
+            "regulation": [
+              "Kartu Keluarga asli",
+              "KTP-EL asli (apabila yang melakukan pindah diatas usia 17 tahun)",
+              "Kartu Keluarga tumpang/ tujuan asli (apabila yang melakukan pindah anak dibawah usia 17 tahun)"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          },
+          {
+            "sub_category_name": "Kedatangan",
+            "description": "Layanan yang diperuntukan untuk pembuatan Surat Keterangan Datang Warga Negara Indonesia (SKDWNI) dan penerbitan Kartu Keluarga baru",
+            "regulation": [
+              "Surat Keterangan Pindah Warga Negara Indonesia (SKPWNI) asli dari daerah asal",
+              "Kartu Keluarga Tujuan asli (apabila yang melakukan pindah anak usia dibawah 17 (tujuh belas) tahun)",
+              "Buku Nikah/ Akta Perkawinan asli"
+            ],
+            "status": true,
+            "status_description": null,
+            "optional_sub_category": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category_name": "Pencatatan Sipil",
+    "description": "Bidang pelayanan pada Dinas Kependudukan dan Pencatatan Sipil.",
+    "sub_category": [
+      {
+        "sub_category_name": "Akta Kelahiran",
+        "description": "Merupakan layanan untuk anak yang baru lahir atau belum memiliki akta kelahiran dari perkawinan orang tua sesuai dengan undang-undang perkawinan.",
+        "regulation": [
+          "Pemohon merupakan penduduk Kota Palembang",
+          "Data anggota keluarga sudah tercatat di dalam Kartu Keluarga",
+          "Mengunggah buku nikah/akta perkawinan",
+          "Mengunggah surat keterangan kelahiran dari RS/klinik/bidan bersalin",
+          "Mengunggah KTP-EL asli salah satu orang tua (ayah/ibu) bagi anak usia 0-17 tahun. Bila di atas 17 tahun Mengunggah KTP-EL asli yang bersangkutan"
+        ],
+        "status": true,
+        "status_description": null,
+        "optional_sub_category": []
+      },
+      {
+        "sub_category_name": "Akta Kematian",
+        "description": "Merupakan layanan akta kematian untuk dokumen resmi yang menyatakan peristiwa kematian seseorang dan terdata Sistem Informasi Administrasi kependudukan.",
+        "regulation": [
+          "Pemohon merupakan anggota keluarga dari pihak yang meninggal dunia",
+          "Mengunggah Kartu Keluarga asli yang meninggal dunia",
+          "Mengunggah KTP-EL asli pelapor/pemohon",
+          "Mengunggah surat keterangan kematian asli dari Rumah Sakit/Kelurahan"
+        ],
+        "status": true,
+        "status_description": null,
+        "optional_sub_category": []
+      }
+    ]
+  },
+  {
+    "category_name": "Inovasi Layanan",
+    "description": "Layanan kolaborasi dengan instansi-instansi yang ditujukan secara khusus.",
+    "sub_category": [
+      {
+        "sub_category_name": "GLADIATOR HULUBALANG",
+        "description": "Gelar Layanan Administrasi Kependudukan di Atas Motor, Khusus Layanan Untuk Bantu Masyarakat Wilayah Palembang (GLADIATOR HULUBALANG) adalah inovasi pelayanan pendataan dan penerbitan dokumen administrasi kependudukan bagi penduduk rentan di Kota Palembang.",
+        "regulation": [
+          "Pemohon merupakan penduduk kota palembang",
+          "Pengajuan merupakan kategori penduduk rentan (Penyandang Disabilitas, Lanjut Usia, Korban Bencana, Masyarakat Adat Terpencil dan orang terlantar)"
+        ],
+        "status": true,
+        "status_description": null,
+        "optional_sub_category": []
+      }
+    ]
+  }
+]
