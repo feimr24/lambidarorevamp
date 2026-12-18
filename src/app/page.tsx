@@ -63,7 +63,7 @@ export default function Lambidaro() {
           </div>
           <div className="faq">
             {questions.map(([q, a], i) => (
-              <details className="fold" key={q} open={i === 0}>
+              <details className="fold" name="faq" key={q} open={i === 0}>
                 <summary>
                   {q}
                   <i className="dot">
